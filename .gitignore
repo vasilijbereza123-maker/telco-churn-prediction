@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+model_churn.bin
+.ipynb_checkpoints/
+.env
